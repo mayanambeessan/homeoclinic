@@ -1,0 +1,155 @@
+.page-hero {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+  color: var(--white);
+  padding: 64px 0;
+  text-align: center;
+}
+
+.page-hero .badge {
+  background: rgba(255,255,255,0.15);
+  color: var(--white);
+}
+
+.page-hero h1 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin: 12px 0 10px;
+}
+
+.page-hero p {
+  font-size: 1.05rem;
+  opacity: 0.8;
+}
+
+.doctor-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.doctor-avatar-wrap {
+  position: relative;
+}
+
+.doctor-avatar {
+  background: var(--accent-light);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 280px;
+  font-size: 6rem;
+}
+
+.doctor-badge-card {
+  position: absolute;
+  bottom: -18px;
+  right: -18px;
+  background: var(--primary);
+  color: var(--white);
+  padding: 14px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.doctor-badge-value {
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.doctor-badge-label {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-top: 2px;
+}
+
+.doctor-title {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.doctor-desc {
+  color: var(--text-light);
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.doctor-info h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 20px 0 10px;
+}
+
+.qual-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.qual-list li {
+  font-size: 0.9rem;
+  color: var(--gray-700);
+}
+
+.value-card {
+  text-align: center;
+}
+
+.value-icon {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+.value-card h3 {
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.value-card p {
+  font-size: 0.88rem;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.about-homeo-grid {
+  align-items: start;
+}
+
+.homeo-points {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 8px;
+}
+
+.homeo-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--gray-50);
+  padding: 14px 18px;
+  border-radius: var(--radius);
+  border-left: 3px solid var(--accent);
+}
+
+.homeo-point span {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.homeo-point p {
+  font-size: 0.9rem;
+  color: var(--gray-700);
+}
+
+@media (max-width: 900px) {
+  .doctor-grid { grid-template-columns: 1fr; gap: 32px; }
+  .doctor-avatar-wrap { max-width: 320px; margin: 0 auto; }
+}
